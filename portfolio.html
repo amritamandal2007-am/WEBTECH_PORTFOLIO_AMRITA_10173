@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Creative Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+header h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+header p {
+    opacity: 0.9;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 20px;
+}
+
+nav a {
+    color: #ffd369;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.slider {
+    width: 90%;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+}
+
+.slides {
+    display: flex;
+}
+
+.slide {
+    width: 100%;
+    padding: 80px 20px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.slide1 {
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+.slide2 {
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+.slide3 {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.slide img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 0 35px rgba(255,255,255,0.8);
+    margin-bottom: 20px;
+}
+
+.slide h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.slide p {
+    font-size: 18px;
+}
+
+section {
+    width: 85%;
+    margin: 45px auto;
+    padding: 35px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #ffd369;
+
+}
+
+.about-img {
+    width: 180px;
+    float: right;
+    margin-left: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+.skills span {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #ffd369, #ffb347);
+    color: #000;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.project {
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(0,0,0,0.3);
+    border-left: 6px solid #ffd369;
+    border-radius: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    opacity: 0.85;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Amrita</h1>
+    <p>Creative Student • Web Developer • Programmer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="slider">
+    <div class="slides">
+
+        <div class="slide slide1">
+            <img src="my photo.jpeg" alt="my photo">
+            <h2>Hello 👋</h2>
+            <p>Welcome to my beautiful digital portfolio</p>
+        </div>
+
+        <div class="slide slide2">
+            <h2>My Passion 💻</h2>
+            <p>I love coding, creativity, and learning new skills</p>
+        </div>
+
+        <div class="slide slide3">
+            <h2>My Goal 🚀</h2>
+            <p>To become a successful software developer</p>
+        </div>
+
+    </div>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNIh7SKBQWWfZelSYasHYppvUJxOuXJl9jRQ&s" class="about-img" height="60">
+    <p>
+        I am a passionate student with interest in programming and web development.
+        I enjoy building creative and user-friendly websites using HTML, CSS, and C.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>C Programming</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript (Basics)</span>
+        <span>Git & GitHub</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+        <h3>Pattern Logic Tool</h3>
+        <p>Decide number of rows. Use outer loop for rows and inner loop for columns. Control printing of numbers using loop counters. No storage is needed.</p>
+    </div>
+    <div class="project">
+        <h3>C Pattern Programs</h3>
+        <p>Diamond, hourglass & alphabet patterns using C.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: amritamandal2007@gmail.com</p>
+    <p>LinkedIn: https://www.linkedin.com/in/amrita-mandal-62b5ba396?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app</p>
+</section>
+
+<footer>
+    <p>© 2025 Amrita | Designed with 💖</p>
+</footer>
+
+</body>
+</html>
